@@ -1,20 +1,20 @@
-# How five steps became 42
+# How five steps became 42 software activities
 
-I was the business analyst responsible for translating a district municipality’s business licensing process into software. My first outline showed five steps. To understand what each step involved, I spent days with staff in the directorates that handled the applications.
+A business owner could leave the counter with a printed document. A field team could visit the premises and carry out several checks. Neither handover nor every individual check needed its own task in the municipal software.
 
-At the counter, staff checked documents and recorded the application. Elsewhere, an inspector visited the premises. A fire report was required for some businesses. Each person could explain their part in detail. I had to follow the file across those desks to see which decisions depended on one another.
+I spent days with staff across the directorates to understand what happened around the screens. I was responsible for the analysis. I defined the rules for routing the tasks and worked with the developers to implement them. My first outline had five steps. The original software workflow grew to 42 activities and a timer.
 
-## What a rejection meant
+## Reading an inspection task
 
-Two teams reviewed the same application in parallel. One dealt with building inspection, the other with mapping. A chief could send a report back to its author. The zoning director could return one opinion to the corresponding chief. Once the two opinions reached the deputy mayor together, a rejection sent both back for director review.
+The original map distinguishes starting a site inspection (O23) from the inspection task (O25). Where deficiencies are recorded, the workflow includes a timer followed by tasks for a second inspection (O26 and O27). The diagram shows where the software picks up the work again. It does not list what the team checked during a visit.
 
-That distinction determined who received work next. Restarting both reviews after a local correction would have repeated work on an opinion that had already passed. Returning only one opinion after a joint rejection would have skipped a required review.
+[Open the inspection workflow](../diagrams/v2/03-site-inspection.svg) · [Trace the original activities](../docs/v2-traceability.md)
 
-[Inspect the two return paths](../diagrams/v2/02a-zoning-opinions.svg) · [See source activities O14–O22](../docs/v2-traceability.md)
+## What a return arrow establishes
 
-## What we implemented
+In the zoning review, one return path leads to a task within a single branch. Another leads back to both director review tasks. The arrows show the routing. Establishing whether a previous approval remained valid would require separate evidence of the rule governing that approval.
 
-I defined the routing rules and worked with the developers to implement the workflow. Applicants received updates by SMS and a printed document while the license was being finalized. The original map captures only part of that communication. The [implementation notes](../docs/implementation-notes.md) distinguish recorded steps from field recollections.
+[Read the implementation notes](../docs/implementation-notes.md)
 
 ## What the surviving image left out
 
