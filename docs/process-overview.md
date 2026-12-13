@@ -1,10 +1,6 @@
-# Process Overview
+# Municipal licensing software task flow
 
-The process licenses *sıhhi* premises (shops, cafés, restaurants without alcohol service)
-in an Istanbul district municipality, as implemented in the municipal software around
-2014–2015. In practice the business was usually already operating when the owner applied,
-so the workflow reads as **declaration → finalising inspection → final licence, or
-cancellation and closure**. Stage numbers below match the structured v2 diagrams.
+This guide follows tasks in the municipal software for sanitary establishments in an Istanbul district around 2014–2015. References to fieldwork explain the tasks. The original model omits some physical handovers and individual on-site checks. Stage C adds field context to the reconstruction.
 
 ## 1. Registration and site survey
 
@@ -23,14 +19,11 @@ Three reviews run in parallel:
   and the deputy mayor
 - **Zoning status**, reviewed in two parallel branches (building inspection and mapping), each
   with a chief, a rapporteur and the zoning director, then approved by the deputy mayor;
-  a deputy mayor rejection returns both opinions to director review. A director rejection returns only the affected opinion to its chief
+  the return arrows lead to both director tasks after a joint rejection or to the corresponding review task after a director rejection. Approval persistence is unspecified.
 
 ## 3. Site inspection
 
-The directorate starts the inspection. If the zoning status was rejected, the application is
-cancelled and the applicant notified. Otherwise the premises are inspected. If deficiencies
-are found, the business gets 15 days, then a second inspection; if they remain, the
-application is cancelled.
+The workflow distinguishes the start task from the inspection task. A zoning rejection leads to the cancellation path. The deficiency route passes through a timer and second inspection tasks. The map does not enumerate checks made on site.
 
 ## 4. Commission and fee
 
@@ -49,7 +42,7 @@ The rapporteur issues the final licence and the applicant is informed.
 
 ## Cancellation and closure (added in v2)
 
-Because the business is usually operating, every cancellation ends with closure: the case
+In the reconstruction, the five cancellation paths converge on Stage C. The case
 becomes a work order for the municipal police, who seal the premises on site and confirm the
 closure in the system. This stage is not in the source diagram.
 
