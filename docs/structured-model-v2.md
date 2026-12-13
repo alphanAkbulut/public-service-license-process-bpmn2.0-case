@@ -2,7 +2,7 @@
 
 **Scope and date.** A software process map for the licensing of *sıhhi* premises in an
 Istanbul district municipality, as practised around 2014–2015. User tasks are screens or
-forms in the municipal software; physical work is shown only where the system records it.
+forms in the municipal software; the original map can omit paper handovers and individual inspection checks. Stage C adds a manual task for field context. The 42 activities include automated actions and do not count distinct screens.
 Legal comparison as of November 2026: see [legal-basis.md](legal-basis.md).
 
 The original diagram stays the primary artifact. v2 is a restructured, machine-readable
