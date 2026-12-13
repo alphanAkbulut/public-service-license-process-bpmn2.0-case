@@ -1,19 +1,19 @@
-# From Process Analysis to Implementation
+# From field observations to software rules
 
-The BPMN model was used to communicate how the municipal license process should behave in the software.
+I defined the rules with responsibility for the full analysis and worked with developers on the implementation. These examples describe behavior reconstructed from the original map. They are useful checks for anyone reading the model today.
 
-## Analysis outputs used by the team
+| Decision | Expected behavior | Source |
+|---|---|---|
+| A chief returns a draft | The rapporteur in that branch revises the report. The other branch continues independently. | O15–O16, O19–O20 |
+| The zoning director rejects one opinion | The corresponding chief reviews it again. The other opinion keeps its progress. | O16–O17, O20–O21 |
+| The deputy mayor rejects the combined submission | Both opinions return to director review. The chiefs do not start again at intake. | O17, O21, O22 |
+| A first inspection finds deficiencies | The workflow waits for the correction period and routes the case to a second inspection. | Stage 3, original timer |
+| A decision is resubmitted at executive level | The file returns to the appropriate approval level. A final cancellation follows a separate path. | O35–O40 |
 
-- Process stages became workflow steps.
-- Decision points became transition conditions.
-- Role responsibilities informed user permissions and assigned actions.
-- Return paths became correction and resubmission flows.
-- Inspection outcomes became approval or reinspection transitions.
-- Final process outcomes informed application statuses.
+[Trace each activity](v2-traceability.md) · [Open the zoning review](../diagrams/v2/02a-zoning-opinions.svg)
 
-## Implementation result
+## Evidence boundaries
 
-The process was implemented successfully as part of the software product. The model helped preserve the connection between the business workflow and the behavior delivered by the development team.
+The original workflow was implemented. These examples are retrospective descriptions. No production logs or original acceptance tests accompany the surviving image.
 
-This repository focuses on the Business Analyst contribution: understanding the operation, resolving process logic and expressing it in a form that could be implemented.
-
+I recalled automated updates and the printed document issued to applicants. The reconstructed model explicitly adds the deficiency notice, commission rejection path and closure work order. The [addition register](v2-traceability.md#elements-added-not-in-the-source-diagram) identifies those elements separately.
