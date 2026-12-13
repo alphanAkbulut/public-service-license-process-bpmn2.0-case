@@ -6,14 +6,13 @@ forms in the municipal software; physical work is shown only where the system re
 Legal comparison as of November 2026: see [legal-basis.md](legal-basis.md).
 
 The original diagram stays the primary artifact. v2 is a restructured, machine-readable
-version of the **same process**: no step, decision or return path was removed or added
-to the business logic. What changed is how it is organised and notated.
+reconstruction. All 42 original activities and the timer are retained. The author-confirmed extensions are documented separately below.
 
 ## How v2 is organised
 
 | Level | File | What it shows |
 | --- | --- | --- |
-| 0 | `model/v2/00-overview.bpmn` | Six stages as call activities, the applicant as a separate pool, and the four cancellation outcomes |
+| 0 | `model/v2/00-overview.bpmn` | Six stages as call activities, the applicant as a separate pool, and the five cancellation outcomes |
 | 1 | `01-register-and-survey.bpmn` | Registration, site survey, tax accrual, records office |
 | 1 | `02-technical-opinions.bpmn` | Fire report, address determination and zoning query in parallel |
 | 2 | `02a-zoning-opinions.bpmn` | Building inspection and mapping review branches, deputy mayor approval |
@@ -45,7 +44,7 @@ that every original step is mapped exactly once ([v2-traceability.md](v2-traceab
 
 **Organisation**
 
-1. Split into an overview and seven detailed diagrams. Start and end events were added at
+1. Split into an overview and eight detailed diagrams. Start and end events were added at
    the stage cut points.
 2. Roles moved from text annotations and task names into lanes.
    "Ruhsat Müdürlüğü", "Ruhsat ve Denetim Müdürlüğü" and "Ruhsat ve Denetim Müdürü" share one
@@ -75,7 +74,7 @@ that every original step is mapped exactly once ([v2-traceability.md](v2-traceab
 
 11. Stage C, cancellation and closure: the business is usually already operating, so every
     cancellation ends with a closure work order for the municipal police, on-site sealing
-    and confirmation in the system. All four cancellation outcomes lead there.
+    and confirmation in the system. All five cancellation outcomes lead there.
 12. Notes: as-is practice (open first, apply later); receipt and same-day declaration-based
     licence (Art. 6, 12); one-month inspection limit (Art. 13, also a group on the overview);
     final licence (Art. 13); commission and two-level approval as internal practice.
@@ -100,6 +99,4 @@ All questions raised during restructuring are closed:
 
 ## Confidentiality
 
-The model reflects a real municipal workflow. Internal system and project names, legal
-references, document lists and fee rules are left out or generalised. Where the source was
-ambiguous, the gap is shown as an open question instead of being filled with a guess.
+The model reflects a real municipal workflow. The reconstruction generalizes internal system names. The archived image remains unchanged. Notes identify interpretations, including the ambiguous job title in the mapping branch.
