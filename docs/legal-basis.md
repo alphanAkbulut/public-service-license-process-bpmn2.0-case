@@ -9,7 +9,9 @@ alcohol service). Short Turkish quotations are given in the original, with sourc
 software. This comparison reflects the legislation as of November 2026. It is a process
 analysis, not legal advice.
 
-## Reading the process
+## Reading the software workflow
+
+A missing task cannot establish that a required physical action was omitted. Paper handovers and checks during site visits may have no separate node. The added manual task in Stage C is retrospective field context.
 
 The diagram is a **software workflow**: user tasks are screens or forms in the municipal
 system (data entry, scanning documents such as the tax certificate, issuing printed
