@@ -1,8 +1,8 @@
-# How I translated a municipal business licensing process into software
+# How I mapped the software workflow for municipal business licensing
 
-My first outline had five steps. I spent days alongside staff in each directorate of an Istanbul district municipality and mapped 42 activities. I was the sole analyst on the workflow. I defined its business rules and worked with the development team to implement them in the municipal software.
+My first outline had five steps. I spent days alongside staff across several directorates in an Istanbul district municipality. As the sole analyst on this workflow, I defined the routing rules and worked with developers to implement them.
 
-One rule illustrates why I followed applications across departments. If the zoning director returned a report, only that review went back to the chief. If the deputy mayor returned the combined submission, both opinions went back to the zoning director. The software had to route each decision to the right desk and preserve the work already completed.
+**What the 42 activities count.** The original diagram follows tasks through the municipal software, including automated actions. Staff also handed applicants printed documents and visited premises to carry out checks. A single inspection task could represent work that extended well beyond the screen. The number of activities says nothing about how many checks took place on site.
 
 [Read the case study](case-study/case-study.md) · [Follow the zoning decisions](diagrams/v2/02a-zoning-opinions.svg) · [Trace the original steps](docs/v2-traceability.md)
 
