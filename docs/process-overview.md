@@ -23,7 +23,7 @@ Three reviews run in parallel:
   and the deputy mayor
 - **Zoning status**, reviewed in two parallel branches (building inspection and mapping), each
   with a chief, a rapporteur and the zoning director, then approved by the deputy mayor;
-  a rejection sends both branches back
+  a deputy mayor rejection returns both opinions to director review. A director rejection returns only the affected opinion to its chief
 
 ## 3. Site inspection
 
