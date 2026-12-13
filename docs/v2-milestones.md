@@ -15,8 +15,8 @@ can expose as application statuses.
 | Stage 3 | Cancelled — after second inspection | **cancellation → Stage C (closure)** |
 | Stage 3 | Ready for commission review | milestone |
 | Stage 4 | Rejected by commission | **cancellation → Stage C (closure)** |
-| Stage 4 | Debt due: transfer to collection | escalation (meaning to confirm) |
-| Stage 4 | Debt due: transfer to collection | escalation (meaning to confirm) |
+| Stage 4 | Debt due: transfer to collection | escalation (interpreted from source note) |
+| Stage 4 | Debt due: transfer to collection | escalation (interpreted from source note) |
 | Stage 4 | License fee collected | milestone |
 | Stage 5 | Cancelled — deputy mayor level | **cancellation → Stage C (closure)** |
 | Stage 5 | License approved | milestone |
