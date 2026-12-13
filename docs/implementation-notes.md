@@ -1,16 +1,15 @@
-# From field observations to software rules
+# Reading the software task flow
 
-I defined the rules with responsibility for the full analysis and worked with developers on the implementation. These examples describe behavior reconstructed from the original map. They are useful checks for anyone reading the model today.
+The map documents tasks presented to staff and automated actions. A task label can refer to work performed away from the screen. A printed document handed to an applicant or a check performed during a site visit may have no separate node.
 
-| Decision | Expected behavior | Source |
-|---|---|---|
-| A chief returns a draft | The rapporteur in that branch revises the report. The other branch continues independently. | O15–O16, O19–O20 |
-| The zoning director rejects one opinion | The corresponding chief reviews it again. The other opinion keeps its progress. | O16–O17, O20–O21 |
-| The deputy mayor rejects the combined submission | Both opinions return to director review. The chiefs do not start again at intake. | O17, O21, O22 |
-| A first inspection finds deficiencies | The workflow waits for the correction period and routes the case to a second inspection. | Stage 3, original timer |
-| A decision is resubmitted at executive level | The file returns to the appropriate approval level. A final cancellation follows a separate path. | O35–O40 |
+| Source | What the routing shows |
+|---|---|
+| O23, O25 | Starting an inspection and handling the inspection appear as distinct tasks. |
+| T1, O26–O27 | The correction path passes through a timer before the second inspection tasks. |
+| O16–O17, O20–O21 | A director rejection routes back within the corresponding branch. |
+| O17, O21, O22 | The joint rejection path leads to both director review tasks. |
 
-[Trace each activity](v2-traceability.md) · [Open the zoning review](../diagrams/v2/02a-zoning-opinions.svg)
+The diagram leaves the status of any previously recorded approval unspecified. A routing arrow alone cannot establish whether the application retained or reset that status.
 
 ## Evidence boundaries
 
