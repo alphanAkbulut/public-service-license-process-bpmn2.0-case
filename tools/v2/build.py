@@ -789,7 +789,7 @@ def write_docs(used):
             if d["type"].startswith("end"):
                 kind = {"end": "milestone" if p["level"] == 1 else "sub-process result",
                         "end_error": "**cancellation → Stage C (closure)**",
-                        "end_escalation": "escalation (meaning to confirm)"}[d["type"]]
+                        "end_escalation": "escalation (interpreted from source note)"}[d["type"]]
                 if d["type"] == "end" and d.get("added_label"):
                     kind = "side branch end"
                 if p["file"].startswith("07-"):
