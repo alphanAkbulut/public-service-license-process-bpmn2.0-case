@@ -2,11 +2,11 @@
 
 ## Scope
 
-The model starts when the owner applies (the business is usually already operating) and ends when the final license is issued or, after a cancellation, the premises are closed. Activities outside that boundary are referenced only when they affect the process state.
+The original map follows application tasks in the software. A site visit may involve multiple checks behind one task. A paper handover may have no dedicated task. Stage C explicitly adds a manual activity alongside software tasks in the reconstruction.
 
 ## Abstraction level
 
-The detailed model captures the operational activities, responsible roles and alternative paths required by the software flow. The repository overview groups these details into major stages so the complete process remains easy to follow.
+The arrows represent control flow. They do not establish how the database stored a decision, whether an earlier approval remained valid or what happened between two interactions with the software.
 
 ## Gateways
 
