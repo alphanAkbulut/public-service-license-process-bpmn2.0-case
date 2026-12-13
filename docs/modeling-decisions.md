@@ -30,3 +30,7 @@ Applicant withdrawal is not an end state of the process. If a business closes be
 - Executive approval (deputy mayor, then mayor) follows the commission and fee collection.
 
 These assumptions summarize the main process logic shown in the portfolio overview. The detailed model contains the activity-level rules used during analysis and implementation.
+
+## Counting responsibilities
+
+The original account groups responsibilities into 11 roles. The generated matrix contains 16 performer rows, including an automated service, separate rapporteur labels and the municipal police added in Stage C. No one-to-one crosswalk survives. Use the matrix to locate tasks, not to count individual staff or infer decision authority.
