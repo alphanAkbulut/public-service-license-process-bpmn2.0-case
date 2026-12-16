@@ -1,6 +1,6 @@
 # LinkedIn post: workflow automation before AI
 
-Format: text and a single image ([post-image.png](post-image.png)). No carousel, no link in the post.
+Format: text and two images: [post-image.png](post-image.png) first (the 2015 model), [post-image-2.png](post-image-2.png) second (the 2026 rebuild). No carousel, no link in the post.
 
 The image shows the original 2015 BPMN 2.0 model with three of its automated steps up close: a condition that sends an automatic e-mail, the 15-day timer the system counts, and an approve-or-cancel decision that routes the file. Two internal labels are masked in this copy; the original image in [diagrams/](../diagrams/license-process-bpmn.jpg) is unchanged.
 
@@ -14,11 +14,11 @@ That software workflow sat on top of a business process run by people: the clerk
 
 The goal was twofold: make the license easier for the business owner applying for it, and make the whole process manageable for the municipality by tracking and automating dozens of interdependent bureaucratic steps. Once the process ran in the system, every step left a record, which made it far easier to report on and to see where files were slowing down.
 
-This year I rebuilt that 2015 model with AI from the only image I had left. It took a few hours, though it misread the process in a way only someone who had been in the field could catch.
+This year I rebuilt that 2015 model with AI from the only image I had left. In a few hours it split the single sheet into an overview and six stage diagrams, added role lanes and checked each step against today's regulation. What it couldn't do was the part that mattered most in 2015: watch the work in the field, separate the software process from the business process, and decide which of its own conclusions were true. It misread the process in a way only someone who had been there could catch.
 
 The technology for this kind of automation has been around for more than a decade. Today, even AI agents in regulated processes tend to work inside a model like this one, because every step still has to follow explicit rules and leave an audit trail. What decides whether any of it works is still how well you understand the process behind it.
 
-The image is that 2015 model, with three of its automated steps up close.
+The first image is that 2015 model, with three of its automated steps up close. The second is the 2026 rebuild, with what AI made easy and what is still a human job.
 
 Old craft. New tools. Same curiosity.
 
@@ -34,10 +34,10 @@ O yazılım akışı, insanların yürüttüğü bir iş sürecinin üstünde du
 
 Amaç iki yönlüydü: ruhsat için başvuran işletme sahibinin işini kolaylaştırmak ve birbirine bağlı onlarca bürokratik adımı izlenebilir ve otomatik hale getirerek sürecin tamamını belediye için yönetilebilir kılmak. Süreç sistemde çalışmaya başladığında her adım bir kayıt bırakıyordu. Bu da raporlamayı ve dosyaların nerede yavaşladığını görmeyi çok kolaylaştırdı.
 
-Bu yıl o 2015 modelini, elimde kalan tek görüntüden yola çıkarak yapay zekâyla yeniden kurdum. Birkaç saat sürdü, ama süreci ancak sahada bulunmuş birinin yakalayabileceği bir şekilde yanlış okudu.
+Bu yıl o 2015 modelini, elimde kalan tek görüntüden yola çıkarak yapay zekâyla yeniden kurdum. Birkaç saat içinde tek sayfayı bir genel bakışa ve altı aşama diyagramına böldü, rol şeritlerini ekledi ve her adımı bugünkü mevzuatla karşılaştırdı. Yapamadığı ise 2015'te en çok önem taşıyan kısımdı: işi sahada izlemek, yazılım sürecini iş sürecinden ayırmak ve kendi sonuçlarından hangisinin doğru olduğuna karar vermek. Süreci, ancak orada bulunmuş birinin yakalayabileceği bir şekilde yanlış okudu.
 
 Bu tür bir otomasyonun teknolojisi on yıldan fazladır var. Bugün mevzuata bağlı süreçlerde yapay zekâ ajanları bile genellikle böyle bir modelin içinde çalışıyor, çünkü her adımın hâlâ açık kurallara uyması ve denetlenebilir bir iz bırakması gerekiyor. Bunların hiçbirinin işe yarayıp yaramayacağını belirleyen şey hâlâ arkasındaki süreci ne kadar iyi anladığın.
 
-Görsel o 2015 modeli. Altta otomasyon adımlarından üçü yakından görünüyor.
+İlk görsel o 2015 modeli, altta otomasyon adımlarından üçü yakından görünüyor. İkinci görsel 2026'daki yeni versiyon: yapay zekânın kolaylaştırdıkları ve hâlâ insana kalan işler.
 
 Eski bir zanaat. Yeni araçlar. Merak aynı.
