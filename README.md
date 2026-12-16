@@ -2,6 +2,9 @@
 
 End-to-end analysis and BPMN 2.0 modeling of a municipal licence process, completed during my work as a Business Analyst at a company building software for municipalities. The model was the foundation of a working software flow and was implemented in the product.
 
+> **Case study:** [Workflow automation before AI: a 2015 case study](case-study/workflow-automation-before-ai.md) ([Türkçe](case-study/workflow-automation-before-ai.tr.md))
+
+
 The process licenses *sıhhi* premises (shops, cafés, restaurants without alcohol service) in an Istanbul district municipality, around 2014–2015. It is a **software process map**: each user task is a screen or form in the municipal system, where staff enter data, scan documents such as the tax certificate and issue printed documents.
 
 This repository shows the work twice: **before**, the original model exactly as I drew it, and **after**, the same process restructured into a navigable, machine-readable set of diagrams and checked against current legislation.
